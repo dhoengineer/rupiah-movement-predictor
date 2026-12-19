@@ -1,9 +1,10 @@
 # Rupiah Movement Predictor
+**Live demo:** https://rupiah-movement-predictor-4nl5hpiggpd3wm6uxjnup5.streamlit.app/
 
 Eksperimen Machine Learning pada data kurs JISDOR Bank Indonesia (USD/IDR, 2013-2026).
 Pertanyaan: apakah **arah** dan **volatilitas** Rupiah bisa diprediksi dari data historis?
 
-![Demo](reports/app_screenshot.png)
+[![Demo](reports/app_screenshot.png)](https://rupiah-movement-predictor-4nl5hpiggpd3wm6uxjnup5.streamlit.app/)
 
 ## Temuan utama
 
@@ -49,6 +50,7 @@ Fitur terpenting: rata-rata pergerakan harian 5 dan 20 hari terakhir (volatility
 - Hanya memakai riwayat kurs sendiri. Tidak ada suku bunga, data global, atau berita.
 - Data JISDOR adalah satu publikasi per hari kerja, bukan data intraday.
 - Bukan saran investasi.
+- Demo memakai data statis sampai 2026-12-18. Tidak update otomatis.
 
 ## Struktur proyek
 
