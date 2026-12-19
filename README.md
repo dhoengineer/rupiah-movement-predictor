@@ -26,8 +26,8 @@ Pertanyaan: apakah **arah** dan **volatilitas** Rupiah bisa diprediksi dari data
 | Model | Balanced Accuracy | AUC | p-value |
 |---|---|---|---|
 | Baseline | 0.5000 | 0.5000 | 1.0000 |
-| Logistic Regression | 0.5883 | 0.6197 | 0.0005 |
-| Random Forest | 0.6018 | sekitar 0.61 | 0.0005 |
+| Logistic Regression | 0.5883 | 0.6197 | < 0.001 |
+| Random Forest | 0.6018 | sekitar 0.61 | < 0.001 |
 
 Fitur terpenting: rata-rata pergerakan harian 5 dan 20 hari terakhir (volatility clustering: hari tenang cenderung diikuti hari tenang).
 
